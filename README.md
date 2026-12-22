@@ -33,7 +33,7 @@ Install beets and then install this plugin:
     pip install "beets>=2.5.1"
     pip install beets-originquery-ng
 
-Supported Python versions: `3.10` through `3.14`.
+Supported Python versions: `3.11.5` through `3.15`.
 
 Minimal configuration:
 
