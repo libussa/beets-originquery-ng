@@ -1,6 +1,8 @@
 beets-originquery-ng
 ====================
 
+This project is a detached fork that continues x1ppy's work on [beets-originquery](https://github.com/x1ppy/beets-originquery).
+
 The published package name is `beets-originquery-ng`. The beets plugin name is
 `originquery`.
 
